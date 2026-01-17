@@ -63,6 +63,7 @@
 
 1. [How Do Analysts Understand and Verify AI-Assisted Data Analyses?](https://arxiv.org/abs/2309.10947)
 2. [Why Johnny can't prompt: how non-AI experts try (and fail) to design LLM prompts](https://dl.acm.org/doi/abs/10.1145/3544548.3581388)
+3. [The Co‑Evolution Covenant (DeFine, 2026)](https://github.com/its-DeFine/co-evolution-covenant-thesis/blob/main/WHITEPAPER.md) — Draft whitepaper on growth‑gated human–AI partnership (capability budgets, attestations, dockable symbiosis).
 
 ### Generative AI in Computing Education
 
